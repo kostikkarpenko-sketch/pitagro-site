@@ -165,24 +165,18 @@ export default function App() {
           </div>
           <div className="container scout-workflow">
             <h3 className="workflow-heading" id="scout-workflow-heading">{scoutWorkflow.heading}</h3>
-            <p className="scout-preview-note">App Store previews. Tap an image to enlarge it. Identifying details are hidden where necessary.</p>
             <ol className="workflow-grid" aria-labelledby="scout-workflow-heading">
               {scoutWorkflow.steps.map((step, index) => <li className="workflow-step" key={step.title}>
-                <span className="step-number">Step {index + 1}</span>
-                <div className="workflow-media scout-workflow-media">
-                  <a href={step.image} target="_blank" rel="noopener noreferrer" aria-label={`Enlarge ${step.title} App Store preview (opens in a new tab)`}>
-                    <img src={step.image} alt={step.alt} width="588" height="1280" loading="lazy" decoding="async" />
+                <div className="workflow-media scout-tile">
+                  <a href={step.image} target="_blank" rel="noopener noreferrer" aria-label={`Enlarge ${step.title} (opens in a new tab)`}>
+                    <img src={step.image} alt={step.alt} loading="lazy" decoding="async" />
                   </a>
+                  <span className="step-number">Step {index + 1}</span>
                 </div>
                 <div className="workflow-title"><h4>{step.title}</h4></div>
                 <p>{step.description}</p>
-                {step.extra && <a className="scout-extra-preview" href={step.extra.image} target="_blank" rel="noopener noreferrer" aria-label={`${step.extra.label} (opens in a new tab)`}>
-                  <img src={step.extra.image} alt="" width="588" height="1280" loading="lazy" decoding="async" />
-                  <span>{step.extra.label}</span><Icon name="arrow" />
-                </a>}
               </li>)}
             </ol>
-            <p className="scout-workflow-note">{scoutWorkflow.note}</p>
           </div>
         </section>
         <section className="products-section section" id="products" aria-labelledby="products-heading">

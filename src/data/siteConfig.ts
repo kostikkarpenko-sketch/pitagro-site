@@ -24,12 +24,31 @@ export const scoutRelease = {
 export const scoutWorkflow = {
   heading: 'From crop walk to field report',
   steps: [
-    { title: 'Walk & record', description: 'Choose a field, start a crop walk and pin photos and notes as you go.', image: '/media/scout/gps-field-walk.jpg', alt: 'PIT Scout App Store preview showing GPS navigation along a crop walk and photo observation pins.', extra: { image: '/media/scout/bbch-growth-stage.jpg', label: 'View crop growth stages' } },
-    { title: 'Plan your route', description: 'With Smart Track, use recent Sentinel-2 NDVI to plan a route across contrasting areas, where imagery is available.', image: '/media/scout/ndvi-smart-track.jpg', alt: 'PIT Scout App Store preview of NDVI vegetation zones and Smart Track waypoints.', extra: undefined },
-    { title: 'Measure & count', description: 'Estimate length or area from a photo, or review what the camera detects and counts.', image: '/media/scout/measure-area.jpg', alt: 'PIT Scout App Store preview showing leaf area estimates and measurement controls.', extra: { image: '/media/scout/count-in-field.jpg', label: 'View counting screen' } },
-    { title: 'Share your report', description: 'Share or print an A4 report with your observations, photos and a map.', image: '/media/scout/field-visit-report.jpg', alt: 'Example PIT Scout A4 field visit report with observations, photographs and a route map; identifying details obscured.', extra: undefined },
+    {
+      title: 'Walk & record',
+      description: 'Pin photos and notes as you walk the field.',
+      image: '/media/scout/walk-screen.jpg',
+      alt: 'Field map with a crop walk and pinned observations.',
+    },
+    {
+      title: 'Plan your route',
+      description: 'Use Smart Track to plan a walk across contrasting NDVI zones where imagery is available.',
+      image: '/media/scout/track-screen.jpg',
+      alt: 'Smart Track route across areas of differing crop vigour.',
+    },
+    {
+      title: 'Measure & count',
+      description: 'Estimate leaf area from a photo or review a camera count.',
+      image: '/media/scout/measure-screen.jpg',
+      alt: 'Two leaves outlined in Scout with their estimated areas.',
+    },
+    {
+      title: 'Share your report',
+      description: 'Share or print an A4 report with photos, notes and a map.',
+      image: '/media/scout/report-page.jpg',
+      alt: 'Example A4 field visit report showing photographs and a route map.',
+    },
   ],
-  note: 'Measurements and camera counts are estimates. Review the results in the field.',
 };
 // Only populate this with a real, owner-approved video.
 export const mediaConfig = {
