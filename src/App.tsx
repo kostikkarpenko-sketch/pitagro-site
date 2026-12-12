@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { about, brand, contactConfig, hero, mediaConfig, productModules, recordPreview, sampleRelease, sampleSection, scoutRelease } from './data/siteConfig';
+import { about, brand, contactConfig, hero, mediaConfig, productModules, recordPreview, sampleRelease, sampleSection, scoutRelease, scoutWorkflow } from './data/siteConfig';
 import { ProductPreview } from './components/ProductPreview';
 
 const navigation = [
@@ -162,6 +162,20 @@ export default function App() {
               <p className="scout-launch-description">{scoutRelease.blurb}</p>
               <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
             </div>
+          </div>
+          <div className="container scout-workflow">
+            <h3 className="workflow-heading" id="scout-workflow-heading">{scoutWorkflow.heading}</h3>
+            <ol className="workflow-grid" aria-labelledby="scout-workflow-heading">
+              {scoutWorkflow.steps.map((step, index) => <li className="workflow-step" key={step.title}>
+                <div className="workflow-media scout-workflow-media">
+                  <img src="/brand/pit-scout-app-icon.jpg" alt={step.alt} width="1254" height="1254" loading="lazy" decoding="async" />
+                  <span className="step-number">Step {index + 1}</span>
+                </div>
+                <div className="workflow-title"><h4>{step.title}</h4></div>
+                <p>{step.description}</p>
+              </li>)}
+            </ol>
+            <p className="scout-workflow-note">{scoutWorkflow.note}</p>
           </div>
         </section>
         <section className="products-section section" id="products" aria-labelledby="products-heading">

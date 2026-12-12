@@ -21,6 +21,16 @@ export const scoutRelease = {
   heading: 'PIT Scout is now on the App Store',
   blurb: 'Map your crop walk, pin photos and observations, record BBCH growth stages and share an A4 field visit report.',
 };
+export const scoutWorkflow = {
+  heading: 'From crop walk to field report',
+  steps: [
+    { title: 'Start in the field', description: 'Choose your field and start a crop walk. Pin photos and notes as you go.', alt: 'PIT Scout app icon representing starting a crop walk.' },
+    { title: 'Plan with Smart Track', description: 'Use recent Sentinel-2 NDVI to plan a route through contrasting areas, where imagery is available.', alt: 'PIT Scout app icon representing Smart Track route planning.' },
+    { title: 'Measure & count', description: 'Estimate length or area from a photo, or count and review what the camera detects.', alt: 'PIT Scout app icon representing photo measurements and counts.' },
+    { title: 'Share or print', description: 'Share or print an A4 field visit report with observations, photos and a map.', alt: 'PIT Scout app icon representing sharing a field visit report.' },
+  ],
+  note: 'Measurements and camera counts are estimates. Review the results in the field.',
+};
 // Only populate this with a real, owner-approved video.
 export const mediaConfig = {
   sampleVideoUrl: '', // A brand film is not a PIT Sample application demonstration.
