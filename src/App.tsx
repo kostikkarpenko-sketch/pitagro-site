@@ -82,6 +82,7 @@ export default function App() {
                 <p className="hero-description">{hero.blurb}</p>
                 <div className="hero-actions">
                   <a className="button button-lime" href={hero.primaryCtaTarget}>{hero.primaryCtaLabel}<Icon name="arrow" /></a>
+                  <a className="button button-lime hero-scout-download" href={scoutRelease.appStoreUrl}>Download PIT Scout<Icon name="arrow" /></a>
                 </div>
                 <p className="hero-release-note">PIT Sample is now on the UK App Store.</p>
                 <p className="hero-supporting-line">{hero.supportingLine}</p>
