@@ -166,10 +166,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7bad36; outline-offs
   .scout-launch-description { font-size: 16px; }
 }
 
-/* Keep both released apps within easy reach on mobile. */
-.hero-actions .hero-scout-download { display: none; }
+/* Show both released apps side by side, stacking the buttons on mobile. */
+.hero-actions .hero-scout-download { display: inline-flex; }
 @media (max-width: 600px) {
   .hero-actions { flex-direction: column; align-items: flex-start; gap: 12px; }
   .hero-actions .button { width: 100%; max-width: 320px; justify-content: space-between; font-size: 14px; padding-inline: 22px; }
-  .hero-actions .hero-scout-download { display: inline-flex; }
 }
