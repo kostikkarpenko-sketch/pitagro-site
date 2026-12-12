@@ -15,6 +15,13 @@ export const sampleRelease = {
   region: 'Now available in the United Kingdom.',
   subscriptionNote: 'A subscription is required to prepare new routes and start sampling. Plans and trial eligibility are shown in the App Store.',
 };
+export const scoutRelease = {
+  appStoreUrl: 'https://apps.apple.com/gb/app/pit-scout/id6819796122',
+  status: 'Available on the App Store' as const,
+  heading: 'PIT Scout is now on the App Store',
+  blurb: 'Map your crop walk, pin photos and observations, record BBCH growth stages and share an A4 field visit report.',
+  region: 'Available in the United Kingdom and Ukraine.',
+};
 // Only populate this with a real, owner-approved video.
 export const mediaConfig = {
   sampleVideoUrl: '', // A brand film is not a PIT Sample application demonstration.
@@ -39,7 +46,7 @@ export const productModules: ProductModule[] = [
   { id: 'point', name: 'PIT Point', status: 'Field-tested prototype', icon: '/brand/pit-point-app-icon.jpg', summary: 'Precision navigation for reaching and revisiting important field locations.' },
   { id: 'lens', name: 'PITSense', status: 'In development', icon: '/brand/pit-sense-app-icon.jpg', summary: 'Crop and trial observation with PITCam. Soil-moisture and leaf-wetness monitoring are planned extensions.' },
   { id: 'sky', name: 'PIT Sky', status: 'Planned', icon: '/brand/pit-sky-app-icon.jpg', summary: 'Aerial crop observation and field mapping.' },
-  { id: 'scout', name: 'PIT Scout', status: 'In development', icon: '/brand/pit-scout-app-icon.jpg', summary: 'Record field walks, photos and observations, then bring the visit together in a report.' },
+  { id: 'scout', name: 'PIT Scout', status: scoutRelease.status, icon: '/brand/pit-scout-app-icon.jpg', summary: 'Record field walks, photos and observations, then bring the visit together in a report.' },
   { id: 'yield', name: 'PIT Yield', status: 'In development', icon: '/brand/pit-yield-app-icon.jpg', summary: 'An early development direction focused on yield potential. Product details will follow.' },
   { id: 'support', name: 'PIT Support', status: 'In development', icon: '/brand/pit-support-icon.png', summary: 'Weather, agricultural information and market context to help plan fieldwork.' },
   { id: 'sport', name: 'PIT Sport', status: 'In development', icon: '/brand/pit-sport-icon.jpg', summary: 'Workout logging and FIELD FIT movement routines built around the agricultural working day.' },

@@ -149,3 +149,20 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7bad36; outline-offs
 .sample-methods li { display: flex; align-items: flex-start; gap: 9px; max-width: 100%; font-size: 15px; line-height: 1.6; }
 .sample-methods .icon { color: var(--forest); width: 21px; height: 21px; flex-basis: 21px; margin-top: 2px; }
 @media (max-width: 600px) { .quickstart-steps { grid-template-columns: 1fr; gap: 20px; } .sample-methods ul { flex-direction: column; gap: 13px; } .hero-release-note { font-size: 13px; } }
+
+/* PIT Scout launch: independent from the existing PIT Sample section. */
+.scout-section { border-top: 1px solid #dce4da; }
+.scout-launch { display: grid; grid-template-columns: minmax(160px, 240px) minmax(0, 1fr); align-items: center; gap: clamp(28px, 5vw, 72px); }
+.scout-launch-icon { display: block; width: 100%; height: auto; object-fit: contain; }
+.scout-launch-copy { min-width: 0; max-width: 760px; }
+.scout-launch .eyebrow { color: var(--forest); margin-bottom: 12px; }
+.scout-launch h2 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.2; }
+.scout-launch-description { margin: 20px 0 26px; color: var(--muted); font-size: 18px; line-height: 1.75; }
+.scout-launch .button { max-width: 100%; white-space: normal; gap: 14px; }
+.scout-launch-region { margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.scout-card-link { display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 44px; margin-top: 12px; color: var(--forest); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 600px) {
+  .scout-launch { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .scout-launch-icon { width: 132px; }
+  .scout-launch-description { font-size: 16px; }
+}

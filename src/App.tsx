@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { about, brand, contactConfig, hero, mediaConfig, productModules, recordPreview, sampleRelease, sampleSection } from './data/siteConfig';
+import { about, brand, contactConfig, hero, mediaConfig, productModules, recordPreview, sampleRelease, sampleSection, scoutRelease } from './data/siteConfig';
 import { ProductPreview } from './components/ProductPreview';
 
 const navigation = [
@@ -151,11 +151,23 @@ export default function App() {
             </aside>
           </div>
         </section>
+        <section className="scout-section section" id="pit-scout" aria-labelledby="scout-heading">
+          <div className="container scout-launch">
+            <img className="scout-launch-icon" src="/brand/pit-scout-app-icon.jpg" alt="PIT Scout app icon" width="640" height="640" loading="lazy" decoding="async" />
+            <div className="scout-launch-copy">
+              <p className="eyebrow">Crop walks and field records</p>
+              <h2 id="scout-heading">{scoutRelease.heading}</h2>
+              <p className="scout-launch-description">{scoutRelease.blurb}</p>
+              <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
+              <p className="scout-launch-region">{scoutRelease.region}</p>
+            </div>
+          </div>
+        </section>
         <section className="products-section section" id="products" aria-labelledby="products-heading">
           <div className="container">
             <div className="section-heading">
               <div><p className="eyebrow">Beyond sampling</p><h2 id="products-heading">The PIT Agro ecosystem</h2></div>
-              <p className="section-description">Alongside PIT Sample: field observation, monitoring, weather, movement and agricultural learning. These products are in development or at prototype stage, not publicly released.</p>
+              <p className="section-description">Alongside PIT Sample: field observation, monitoring, weather, movement and agricultural learning. PIT Scout is available now. Other products are planned, in development or at prototype stage.</p>
             </div>
             <div className="product-grid">
               {productModules.filter((product) => product.id !== 'sample').map((product) => <article className={`product-card product-${product.id}`} aria-labelledby={`product-${product.id}-heading`} key={product.id}>
@@ -164,6 +176,7 @@ export default function App() {
                   <h3 id={`product-${product.id}-heading`}>PIT{product.name.startsWith('PIT ') ? ' ' : ''}<span>{product.name.replace(/^PIT ?/, '')}</span></h3>
                   <p>{product.summary}</p>
                   <span className={`status ${statusClass(product.status)}`}><span className="status-dot" />{product.status}</span>
+                  {product.id === 'scout' && <a className="scout-card-link" href="#pit-scout">Explore PIT Scout <Icon name="arrow" /></a>}
                   <ProductPreview media={product.preview} />
                 </div>
               </article>)}
