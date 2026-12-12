@@ -173,8 +173,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7bad36; outline-offs
   .hero-actions .button { width: 100%; max-width: 320px; justify-content: space-between; font-size: 14px; padding-inline: 22px; }
 }
 
-/* Reuse the established workflow grid without implying these icons are app screenshots. */
+/* Original App Store previews, arranged in the established workflow grid. */
 .scout-workflow { margin-top: 48px; }
-.scout-workflow-media { display: grid; place-items: center; background: #fff; border: 1px solid #dce4da; }
-.scout-workflow-media > img { width: 65%; height: 65%; object-fit: contain; }
+.scout-workflow .step-number { position: static; width: max-content; min-height: 30px; margin-bottom: 10px; box-shadow: none; }
+.scout-workflow-media { height: auto; aspect-ratio: 588 / 1280; overflow: hidden; background: #a46e32; }
+.scout-workflow-media > a { display: block; width: 100%; height: 100%; }
+.scout-workflow-media img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.scout-workflow-media:focus-within { outline: 3px solid #7bad36; outline-offset: 4px; }
+.scout-extra-preview { display: flex; align-items: center; gap: 9px; min-height: 44px; margin-top: 14px; font-size: 13px; font-weight: 600; line-height: 1.4; color: var(--forest); text-decoration: none; }
+.scout-extra-preview img { width: 34px; height: auto; border-radius: 4px; flex: 0 0 34px; }
+.scout-extra-preview span { flex: 1; min-width: 0; }
+.scout-extra-preview .icon { width: 16px; height: 16px; flex-basis: 16px; }
+.scout-extra-preview:hover span { text-decoration: underline; }
 .scout-workflow-note { margin-top: 24px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+.scout-preview-note { margin: -8px 0 22px; color: var(--muted); font-size: 13px; line-height: 1.6; }

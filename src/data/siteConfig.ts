@@ -24,10 +24,10 @@ export const scoutRelease = {
 export const scoutWorkflow = {
   heading: 'From crop walk to field report',
   steps: [
-    { title: 'Start in the field', description: 'Choose your field and start a crop walk. Pin photos and notes as you go.', alt: 'PIT Scout app icon representing starting a crop walk.' },
-    { title: 'Plan with Smart Track', description: 'Use recent Sentinel-2 NDVI to plan a route through contrasting areas, where imagery is available.', alt: 'PIT Scout app icon representing Smart Track route planning.' },
-    { title: 'Measure & count', description: 'Estimate length or area from a photo, or count and review what the camera detects.', alt: 'PIT Scout app icon representing photo measurements and counts.' },
-    { title: 'Share or print', description: 'Share or print an A4 field visit report with observations, photos and a map.', alt: 'PIT Scout app icon representing sharing a field visit report.' },
+    { title: 'Walk & record', description: 'Choose a field, start a crop walk and pin photos and notes as you go.', image: '/media/scout/gps-field-walk.jpg', alt: 'PIT Scout App Store preview showing GPS navigation along a crop walk and photo observation pins.', extra: { image: '/media/scout/bbch-growth-stage.jpg', label: 'View crop growth stages' } },
+    { title: 'Plan your route', description: 'With Smart Track, use recent Sentinel-2 NDVI to plan a route across contrasting areas, where imagery is available.', image: '/media/scout/ndvi-smart-track.jpg', alt: 'PIT Scout App Store preview of NDVI vegetation zones and Smart Track waypoints.', extra: undefined },
+    { title: 'Measure & count', description: 'Estimate length or area from a photo, or review what the camera detects and counts.', image: '/media/scout/measure-area.jpg', alt: 'PIT Scout App Store preview showing leaf area estimates and measurement controls.', extra: { image: '/media/scout/count-in-field.jpg', label: 'View counting screen' } },
+    { title: 'Share your report', description: 'Share or print an A4 report with your observations, photos and a map.', image: '/media/scout/field-visit-report.jpg', alt: 'Example PIT Scout A4 field visit report with observations, photographs and a route map; identifying details obscured.', extra: undefined },
   ],
   note: 'Measurements and camera counts are estimates. Review the results in the field.',
 };
