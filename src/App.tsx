@@ -161,6 +161,7 @@ export default function App() {
               <h2 id="scout-heading">{scoutRelease.heading}</h2>
               <p className="scout-launch-description">{scoutRelease.blurb}</p>
               <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
+              <div><a className="scout-card-link" href="https://www.youtube.com/shorts/8EK4cDDUaeI"><Icon name="youtube" /> Watch PIT Scout on YouTube</a></div>
             </div>
           </div>
           <div className="container scout-workflow">
