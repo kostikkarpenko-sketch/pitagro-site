@@ -16,11 +16,10 @@ export const sampleRelease = {
   subscriptionNote: 'A subscription is required to prepare new routes and start sampling. Plans and trial eligibility are shown in the App Store.',
 };
 export const scoutRelease = {
-  appStoreUrl: 'https://apps.apple.com/gb/app/pit-scout/id6819796122',
+  appStoreUrl: 'https://apps.apple.com/app/id6819796122',
   status: 'Available on the App Store' as const,
   heading: 'PIT Scout is now on the App Store',
   blurb: 'Map your crop walk, pin photos and observations, record BBCH growth stages and share an A4 field visit report.',
-  region: 'Available in the United Kingdom and Ukraine.',
 };
 // Only populate this with a real, owner-approved video.
 export const mediaConfig = {

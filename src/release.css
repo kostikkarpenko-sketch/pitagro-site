@@ -159,7 +159,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7bad36; outline-offs
 .scout-launch h2 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.2; }
 .scout-launch-description { margin: 20px 0 26px; color: var(--muted); font-size: 18px; line-height: 1.75; }
 .scout-launch .button { max-width: 100%; white-space: normal; gap: 14px; }
-.scout-launch-region { margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .scout-card-link { display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 44px; margin-top: 12px; color: var(--forest); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 600px) {
   .scout-launch { grid-template-columns: minmax(0, 1fr); gap: 24px; }

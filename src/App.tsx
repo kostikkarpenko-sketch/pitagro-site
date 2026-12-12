@@ -160,7 +160,6 @@ export default function App() {
               <h2 id="scout-heading">{scoutRelease.heading}</h2>
               <p className="scout-launch-description">{scoutRelease.blurb}</p>
               <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
-              <p className="scout-launch-region">{scoutRelease.region}</p>
             </div>
           </div>
         </section>
