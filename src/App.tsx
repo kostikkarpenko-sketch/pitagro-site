@@ -5,6 +5,7 @@ import { ProductPreview } from './components/ProductPreview';
 const navigation = [
   { label: 'Products', href: '#products' },
   { label: 'PIT Sample', href: '#pit-sample' },
+  { label: 'PIT Scout', href: '#pit-scout' },
   { label: 'About', href: '#about' },
 ];
 
