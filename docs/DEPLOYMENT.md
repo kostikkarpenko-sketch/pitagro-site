@@ -59,6 +59,7 @@ No deployment workflow is active in this project: publishing is deliberately a s
 4. Verify domain ownership, configure custom domain, then DNS.
 5. Build with the public environment, upload only dist and enable HTTPS.
 6. Check apex/www redirect, HTTPS, favicon, canonical, robots, sitemap and the actual LinkedIn sharing preview.
+7. For app releases, verify the version and release notes in each linked App Store storefront. After deployment, check the product copy and country links on the live site at mobile and desktop widths.
 
 No analytics, forms, cookies or invented social accounts were added.
 

@@ -84,7 +84,7 @@ export default function App() {
                   <a className="button button-lime" href={hero.primaryCtaTarget}>{hero.primaryCtaLabel}<Icon name="arrow" /></a>
                   <a className="button button-lime hero-scout-download" href={scoutRelease.appStoreUrl}>Download PIT Scout<Icon name="arrow" /></a>
                 </div>
-                <p className="hero-release-note">PIT Sample is now on the UK App Store.</p>
+                <p className="hero-release-note">PIT Sample {sampleRelease.version} is available in the UK, US, Canada and Mexico.</p>
                 <p className="hero-supporting-line">{hero.supportingLine}</p>
               </div>
               <div className="hero-photo-space"><p className="handwritten hero-inscription">It all starts<br />with the soil.</p></div>
@@ -92,7 +92,7 @@ export default function App() {
           </div>
           <div className="proof-strip">
             <div className="container proof-grid" aria-label="PIT Sample at a glance">
-              <p><Icon name="check" /><span>Available on the UK App Store</span></p>
+              <p><Icon name="check" /><span>Available on the App Store</span></p>
               <p><Icon name="field" /><span>Built around real fieldwork</span></p>
               <p><Icon name="route" /><span>Guided sampling workflow</span></p>
             </div>
@@ -111,7 +111,15 @@ export default function App() {
                 <p>{sampleSection.blurb}</p>
                 <div className="sample-download">
                   <a className="button button-dark" href={sampleRelease.appStoreUrl}>Download on the App Store <Icon name="arrow" /></a>
-                  <p>{sampleRelease.region}</p>
+                  <p>
+                    App Store by country:{' '}
+                    {sampleRelease.storefronts.map(({ label, code }, index) => (
+                      <span key={code}>
+                        {index > 0 && ' · '}
+                        <a href={`https://apps.apple.com/${code}/app/pit-sample/id6815963001`}>{label}</a>
+                      </span>
+                    ))}
+                  </p>
                   <p className="sample-purchase-note">{sampleRelease.subscriptionNote}</p>
                 </div>
                 <p className="handwritten">From soil to insight.</p>

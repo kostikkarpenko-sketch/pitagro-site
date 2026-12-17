@@ -12,7 +12,13 @@ export const contactConfig = publicContact;
 export const sampleRelease = {
   appStoreUrl: 'https://apps.apple.com/gb/app/pit-sample/id6815963001',
   status: 'Available on the App Store' as const,
-  region: 'Now available in the United Kingdom.',
+  version: '1.0.3',
+  storefronts: [
+    { label: 'United Kingdom', code: 'gb' },
+    { label: 'United States', code: 'us' },
+    { label: 'Canada', code: 'ca' },
+    { label: 'Mexico', code: 'mx' },
+  ],
   subscriptionNote: 'A subscription is required to prepare new routes and start sampling. Plans and trial eligibility are shown in the App Store.',
 };
 export const scoutRelease = {
@@ -92,7 +98,7 @@ export const hero = {
 
 export const sampleSection = {
   heading: 'Guided sampling. Clear records.',
-  blurb: 'Our first released product, now on the UK App Store. Developed from real field experience, PIT Sample makes soil sampling simple, practical and easy to manage: prepare a route, follow GPS guidance and keep clear records.',
+  blurb: 'Plan a soil sampling route, follow it with GPS and keep a record of each visit. Version 1.0.3 adds sampling guidance for four US states and profiles for five Canadian provinces. In Mexico, you can configure soil fertility sampling and use the app in Mexican Spanish.',
   quickStart: [
     { title: 'Field', description: 'Select the field tool.' },
     { title: 'Boundary', description: 'Tap the centre of your field to generate its boundary automatically.' },
