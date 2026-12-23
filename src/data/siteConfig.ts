@@ -9,23 +9,29 @@ export const brand = {
   logo: '/brand/pitagro-logo-header.png',
 };
 export const contactConfig = publicContact;
+const releaseStorefronts = [
+  { label: 'United Kingdom', code: 'gb' },
+  { label: 'United States', code: 'us' },
+  { label: 'Canada', code: 'ca' },
+  { label: 'Australia', code: 'au' },
+];
+
 export const sampleRelease = {
   appStoreUrl: 'https://apps.apple.com/gb/app/pit-sample/id6815963001',
   status: 'Available on the App Store' as const,
-  version: '1.0.3',
-  storefronts: [
-    { label: 'United Kingdom', code: 'gb' },
-    { label: 'United States', code: 'us' },
-    { label: 'Canada', code: 'ca' },
-    { label: 'Mexico', code: 'mx' },
-  ],
-  subscriptionNote: 'A subscription is required to prepare new routes and start sampling. Plans and trial eligibility are shown in the App Store.',
+  version: '1.1.0',
+  details: 'Move grid lines or merge small cells at the field edge. Saved records keep their sample IDs. Share field boundaries and sampling records as .pitagro files. New interface languages include Polish, German, French and Spanish (Spain).',
+  storefronts: [...releaseStorefronts, { label: 'Mexico', code: 'mx' }],
+  subscriptionNote: 'Build your first three sampling routes free on this device. A subscription is required for further routes.',
 };
 export const scoutRelease = {
   appStoreUrl: 'https://apps.apple.com/app/id6819796122',
   status: 'Available on the App Store' as const,
-  heading: 'PIT Scout is now on the App Store',
-  blurb: 'Map your crop walk, pin photos and observations, record BBCH growth stages and share an A4 field visit report.',
+  version: '1.0.1',
+  subscriptionNote: 'Start your first three scouting visits free on this device. Further visits and .pitagro file exchange require a subscription.',
+  storefronts: releaseStorefronts,
+  heading: 'From crop walk to a compact A4 report',
+  blurb: 'Open a field from PIT Sample using the iOS share sheet and review it before saving. Pin photos and observations during your visit, then share the field and its compact A4 visit report together in a .pitagro file.',
 };
 export const scoutWorkflow = {
   heading: 'From crop walk to field report',
@@ -98,7 +104,7 @@ export const hero = {
 
 export const sampleSection = {
   heading: 'Guided sampling. Clear records.',
-  blurb: 'Plan a soil sampling route, follow it with GPS and keep a record of each visit. Version 1.0.3 adds sampling guidance for four US states and profiles for five Canadian provinces. In Mexico, you can configure soil fertility sampling and use the app in Mexican Spanish.',
+  blurb: 'Plan a pasture transect in New Zealand, sample a paddock in Australia or walk a zigzag in South Africa. Choose from 34 country profiles or the International profile.',
   quickStart: [
     { title: 'Field', description: 'Select the field tool.' },
     { title: 'Boundary', description: 'Tap the centre of your field to generate its boundary automatically.' },

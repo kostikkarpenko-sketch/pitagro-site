@@ -9,6 +9,20 @@ const navigation = [
   { label: 'About', href: '#about' },
 ];
 
+function StorefrontLinks({ countries, appPath }: { countries: { label: string; code: string }[]; appPath: string }) {
+  return (
+    <p>
+      App Store by country:{' '}
+      {countries.map(({ label, code }, index) => (
+        <span key={code}>
+          {index > 0 && ' · '}
+          <a href={`https://apps.apple.com/${code}/app/${appPath}`}>{label}</a>
+        </span>
+      ))}
+    </p>
+  );
+}
+
 function Icon({ name }: { name: 'arrow' | 'menu' | 'close' | 'mail' | 'play' | 'check' | 'field' | 'route' | 'linkedin' | 'youtube' | 'instagram' }) {
   if (name === 'linkedin') return <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96C2 21.32 2.69 22 3.55 22h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2ZM7.93 18.74H4.98V9.2h2.95v9.54ZM6.46 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.28 10.84h-2.95V14.1c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.72H9.52V9.2h2.83v1.3h.04c.4-.74 1.36-1.53 2.8-1.53 3 0 3.55 1.97 3.55 4.53v5.24Z" /></svg>;
   return <svg className="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -84,7 +98,7 @@ export default function App() {
                   <a className="button button-lime" href={hero.primaryCtaTarget}>{hero.primaryCtaLabel}<Icon name="arrow" /></a>
                   <a className="button button-lime hero-scout-download" href={scoutRelease.appStoreUrl}>Download PIT Scout<Icon name="arrow" /></a>
                 </div>
-                <p className="hero-release-note">PIT Sample {sampleRelease.version} is available in the UK, US, Canada and Mexico.</p>
+                <p className="hero-release-note">On the App Store: PIT Sample {sampleRelease.version} and PIT Scout {scoutRelease.version}.</p>
                 <p className="hero-supporting-line">{hero.supportingLine}</p>
               </div>
               <div className="hero-photo-space"><p className="handwritten hero-inscription">It all starts<br />with the soil.</p></div>
@@ -109,17 +123,10 @@ export default function App() {
               <div className="sample-intro-copy">
                 <span className="status status-tested"><span className="status-dot" />{sampleRelease.status}</span>
                 <p>{sampleSection.blurb}</p>
+                <p>{sampleRelease.details}</p>
                 <div className="sample-download">
                   <a className="button button-dark" href={sampleRelease.appStoreUrl}>Download on the App Store <Icon name="arrow" /></a>
-                  <p>
-                    App Store by country:{' '}
-                    {sampleRelease.storefronts.map(({ label, code }, index) => (
-                      <span key={code}>
-                        {index > 0 && ' · '}
-                        <a href={`https://apps.apple.com/${code}/app/pit-sample/id6815963001`}>{label}</a>
-                      </span>
-                    ))}
-                  </p>
+                  <StorefrontLinks countries={sampleRelease.storefronts} appPath="pit-sample/id6815963001" />
                   <p className="sample-purchase-note">{sampleRelease.subscriptionNote}</p>
                 </div>
                 <p className="handwritten">From soil to insight.</p>
@@ -165,10 +172,14 @@ export default function App() {
           <div className="container scout-launch">
             <img className="scout-launch-icon" src="/brand/pit-scout-app-icon.jpg" alt="PIT Scout app icon" width="640" height="640" loading="lazy" decoding="async" />
             <div className="scout-launch-copy">
-              <p className="eyebrow">Crop walks and field records</p>
+              <p className="eyebrow">PIT Scout {scoutRelease.version}</p>
               <h2 id="scout-heading">{scoutRelease.heading}</h2>
               <p className="scout-launch-description">{scoutRelease.blurb}</p>
-              <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
+              <div className="sample-download">
+                <a className="button button-dark" href={scoutRelease.appStoreUrl}>Download PIT Scout on the App Store <Icon name="arrow" /></a>
+                <StorefrontLinks countries={scoutRelease.storefronts} appPath="pit-scout/id6819796122" />
+                <p className="sample-purchase-note">{scoutRelease.subscriptionNote}</p>
+              </div>
               <div><a className="scout-card-link" href="https://www.youtube.com/shorts/8EK4cDDUaeI"><Icon name="youtube" /> Watch PIT Scout on YouTube</a></div>
             </div>
           </div>
