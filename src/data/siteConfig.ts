@@ -19,38 +19,38 @@ const releaseStorefronts = [
 export const sampleRelease = {
   appStoreUrl: 'https://apps.apple.com/gb/app/pit-sample/id6815963001',
   status: 'Available on the App Store' as const,
-  version: '1.1.0',
-  details: 'Move grid lines or merge small cells at the field edge. Saved records keep their sample IDs. Share field boundaries and sampling records as .pitagro files. New interface languages include Polish, German, French and Spanish (Spain).',
+  version: '1.1.1',
+  details: 'Adjust grid boundaries or merge neighbouring cells in any supported grid profile. Saved records keep their sample IDs. In Soil Health Assessment, follow the steps and count earthworms by hand. Share field boundaries and sampling records as .pitagro files. Interface languages include Polish, German, French and Spanish (Spain).',
   storefronts: [...releaseStorefronts, { label: 'Mexico', code: 'mx' }],
   subscriptionNote: 'Build your first three sampling routes free on this device. A subscription is required for further routes.',
 };
 export const scoutRelease = {
   appStoreUrl: 'https://apps.apple.com/app/id6819796122',
   status: 'Available on the App Store' as const,
-  version: '1.0.1',
+  version: '1.0.2',
   subscriptionNote: 'Start your first three scouting visits free on this device. Further visits and .pitagro file exchange require a subscription.',
   storefronts: releaseStorefronts,
   heading: 'From crop walk to a compact A4 report',
-  blurb: 'Open a field from PIT Sample using the iOS share sheet and review it before saving. Pin photos and observations during your visit, then share the field and its compact A4 visit report together in a .pitagro file.',
+  blurb: 'Open a field from PIT Sample using the iOS share sheet and review it before saving. Choose a scouting method for Australia, New Zealand, Ontario or Iowa. Look back at soil health assessments in the field history, then share the field and its compact A4 visit report in one .pitagro file.',
 };
 export const scoutWorkflow = {
   heading: 'From crop walk to field report',
   steps: [
     {
       title: 'Walk & record',
-      description: 'Pin photos and notes as you walk the field.',
+      description: 'Pin photos and notes at numbered stops. Log a finding, mark a stop with nothing observed or return to an unfinished check.',
       image: '/media/scout/walk-screen.jpg',
       alt: 'Field map with a crop walk and pinned observations.',
     },
     {
       title: 'Plan your route',
-      description: 'Use Smart Track to plan a walk across contrasting NDVI zones where imagery is available.',
+      description: 'Follow clearer map markers on your walk. Where NDVI imagery is available, use Smart Track to visit areas of contrasting crop vigour.',
       image: '/media/scout/track-screen.jpg',
       alt: 'Smart Track route across areas of differing crop vigour.',
     },
     {
       title: 'Measure & count',
-      description: 'Estimate leaf area from a photo or review a camera count.',
+      description: 'Estimate leaf area or review a camera count. Camera controls and manual earthworm counts are easier to use.',
       image: '/media/scout/measure-screen.jpg',
       alt: 'Two leaves outlined in Scout with their estimated areas.',
     },
@@ -104,7 +104,7 @@ export const hero = {
 
 export const sampleSection = {
   heading: 'Guided sampling. Clear records.',
-  blurb: 'Plan a pasture transect in New Zealand, sample a paddock in Australia or walk a zigzag in South Africa. Choose from 34 country profiles or the International profile.',
+  blurb: 'Plan a pasture transect in New Zealand, sample a paddock in Australia or walk a zigzag in South Africa. Switch between the 34 country profiles and the International profile while keeping your sampling method. For a whole-field route, go straight to planning without a zoning prompt.',
   quickStart: [
     { title: 'Field', description: 'Select the field tool.' },
     { title: 'Boundary', description: 'Tap the centre of your field to generate its boundary automatically.' },
